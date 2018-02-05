@@ -1,4 +1,4 @@
-![](https://avatars3.githubusercontent.com/u/36169959?s=460&v=4)
+![](https://avatars3.githubusercontent.com/u/36169959?s=160&v=4)
 # Ing. Marduk Pérez de Lara Domínguez
 ## Profesor, alumno, consultor y coordinador
 ### Facultad de Ingeniería UNAM
