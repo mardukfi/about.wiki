@@ -1,5 +1,6 @@
+![](https://avatars3.githubusercontent.com/u/36169959?s=460&v=4)
 # Ing. Marduk Pérez de Lara Domínguez
-## Profesor, consultor y coordinador
+## Profesor, alumno, consultor y coordinador
 ### Facultad de Ingeniería UNAM
 
 Soy Ingeniero en Computación, egresado de la Facultad de Ingeniería de la Universidad Nacional Autónoma de México (UNAM), actualmente me encuentro estudiando la Maestría en Ingeniería en Sistemas en el Posgrado de Ingeniería de la UNAM.
