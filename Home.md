@@ -3,7 +3,7 @@
 ## Profesor, alumno, consultor y coordinador
 ### Facultad de Ingeniería UNAM
 
-Soy Ingeniero en Computación, egresado de la Facultad de Ingeniería de la Universidad Nacional Autónoma de México (UNAM), actualmente me encuentro estudiando la Maestría en Ingeniería en Sistemas en el Posgrado de Ingeniería de la UNAM.
+Soy Ingeniero en Computación, egresado de la Facultad de Ingeniería de la Universidad Nacional Autónoma de México (UNAM), actualmente me encuentro estudiando la Maestría en Ingeniería en Sistemas en el Posgrado de Ingeniería de la UNAM, soy profesor de las asignaturas "Cómputo Móvil" y "Programación Básica" en el Departamento de Computación de la División de Ingeniería Eléctrica de la Facultad de Ingeniería de la UNAM, y coordino las actividades del iOS Development Lab en la Facultad de Ingeniería de la UNAM.
 
 He colaborado para el ramo educativo por mas de 12 años, en especial en las áreas de Tecnología de la Información. He trabajado para Centros Públicos de Investigación del Centro Nacional de Ciencia y Tecnología de México, (CPI´s CONACyT), la Universidad Nacional Autónoma de México (UNAM)  y la Secretaría de Educación Pública (SEP). Además he colaborado en proyectos con investigadores de la Universidad de Minnesota en Estados Unidos y la Universidad de Oxford en Reino Unido.
 
@@ -14,5 +14,3 @@ He participado en cuerpos colegiados como Consejero Universitario de la UNAM, pr
 En la parte de la divulgación del conocimiento y la ciencia he participado en la organización de varios congresos de cómputo y nuevas tecnologías de la UNAM y el CONACyT.
 
 Además de participar como consultor en empresas de desarrollo de software en proyectos para empresas como Deloitte, Liverpool, Banamex, entre otras.
-
-Actualmente soy profesor, coordinador del iOS Development Lab en la Facultad de Ingeniería de la UNAM y alumno de la Maestría de Sistemas con especialidad en planeación en el Posgrado de Ingeniería de la UNAM.
