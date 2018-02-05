@@ -15,6 +15,6 @@ Además trabajé por más de ocho años como funcionario de la Facultad de Ingen
 
 En la parte de la divulgación del conocimiento y la ciencia he participado en la organización de varios congresos de cómputo y nuevas tecnologías de la UNAM y el CONACyT.
 
-Una de mis pasiones es la educación y la tecnología, dada mi experiencia y conocimientos sobre el área tengo el honor de ser reconocido por Apple México como un profesional en el ramo. Apoyo en esta área a escuelas y organizaciones a mejorar sus experiencias de enseñanza aprendizaje.
+Una de mis pasiones es la educación y la tecnología, dada mi experiencia y conocimientos sobre el área. Tengo el honor de ser reconocido por Apple México como un profesional en el ramo. Apoyo en esta área a escuelas y organizaciones a mejorar sus experiencias de enseñanza aprendizaje.
 
 Además de participar como consultor en empresas de desarrollo de software en proyectos para empresas como Deloitte, Liverpool, Banamex, entre otras.
